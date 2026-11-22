@@ -1,8 +1,8 @@
 # Telegram Dev — состояние официальных источников / source status
 
-Проверено / Checked: `2026-11-21T14:46:43.786266+00:00`
+Проверено / Checked: `2026-11-22T14:42:47.096811+00:00`
 
-Источников / Sources: **61** · Новых / New: **0** · Изменившихся / Changed: **0** · Без изменений / Unchanged: **61** · Ошибок / Failures: **0**
+Источников / Sources: **61** · Новых / New: **0** · Изменившихся / Changed: **3** · Без изменений / Unchanged: **58** · Ошибок / Failures: **0**
 
 Проверяется извлечённый текст официальных страниц. Хэш показывает изменение текста, но не описывает его смысл. Ошибка загрузки не считается обновлением или удалением документа.
 
@@ -36,8 +36,8 @@ Hashes compare extracted official source text; this report does not infer what a
 | [Suggested posts](https://core.telegram.org/api/suggested-posts) | telegram-api | unchanged |
 | [Telegram themes](https://core.telegram.org/api/themes) | telegram-api | unchanged |
 | [Working with Updates](https://core.telegram.org/api/updates) | telegram-api | unchanged |
-| [Telegram Bot API](https://core.telegram.org/bots/api) | bot-api | unchanged |
-| [Bot API changelog](https://core.telegram.org/bots/api-changelog) | releases | unchanged |
+| [Telegram Bot API](https://core.telegram.org/bots/api) | bot-api | changed |
+| [Bot API changelog](https://core.telegram.org/bots/api-changelog) | releases | changed |
 | [Blockchain Guidelines](https://core.telegram.org/bots/blockchain-guidelines) | ton | unchanged |
 | [Bots FAQ](https://core.telegram.org/bots/faq) | bot-api | unchanged |
 | [Telegram Bot Features](https://core.telegram.org/bots/features) | bot-api | unchanged |
@@ -61,7 +61,7 @@ Hashes compare extracted official source text; this report does not infer what a
 | [Instant View](https://instantview.telegram.org/) | web-integrations | unchanged |
 | [Instant View Manual](https://instantview.telegram.org/docs) | web-integrations | unchanged |
 | [CHANGELOG.md](https://raw.githubusercontent.com/tdlib/td/master/CHANGELOG.md) | releases | unchanged |
-| [td_api.tl](https://raw.githubusercontent.com/tdlib/td/master/td/generate/scheme/td_api.tl) | tdlib | unchanged |
+| [td_api.tl](https://raw.githubusercontent.com/tdlib/td/master/td/generate/scheme/td_api.tl) | tdlib | changed |
 | [changelog.txt](https://raw.githubusercontent.com/telegramdesktop/tdesktop/dev/changelog.txt) | releases | unchanged |
 | [TON Enhancement Proposals (TEPs)](https://raw.githubusercontent.com/ton-blockchain/TEPs/master/README.md) | ton | unchanged |
 | [ton / Changelog.md](https://raw.githubusercontent.com/ton-blockchain/ton/master/Changelog.md) | ton-releases | unchanged |
