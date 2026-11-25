@@ -1,6 +1,6 @@
 # Telegram Dev — состояние официальных источников / source status
 
-Проверено / Checked: `2026-11-24T17:55:39.256044+00:00`
+Проверено / Checked: `2026-11-25T17:23:37.272700+00:00`
 
 Источников / Sources: **61** · Новых / New: **0** · Изменившихся / Changed: **1** · Без изменений / Unchanged: **60** · Ошибок / Failures: **0**
 
@@ -36,7 +36,7 @@ Hashes compare extracted official source text; this report does not infer what a
 | [Suggested posts](https://core.telegram.org/api/suggested-posts) | telegram-api | unchanged |
 | [Telegram themes](https://core.telegram.org/api/themes) | telegram-api | unchanged |
 | [Working with Updates](https://core.telegram.org/api/updates) | telegram-api | unchanged |
-| [Telegram Bot API](https://core.telegram.org/bots/api) | bot-api | changed |
+| [Telegram Bot API](https://core.telegram.org/bots/api) | bot-api | unchanged |
 | [Bot API changelog](https://core.telegram.org/bots/api-changelog) | releases | unchanged |
 | [Blockchain Guidelines](https://core.telegram.org/bots/blockchain-guidelines) | ton | unchanged |
 | [Bots FAQ](https://core.telegram.org/bots/faq) | bot-api | unchanged |
@@ -66,7 +66,7 @@ Hashes compare extracted official source text; this report does not infer what a
 | [TON Enhancement Proposals (TEPs)](https://raw.githubusercontent.com/ton-blockchain/TEPs/master/README.md) | ton | unchanged |
 | [ton / Changelog.md](https://raw.githubusercontent.com/ton-blockchain/ton/master/Changelog.md) | ton-releases | unchanged |
 | [python-telegram-bot wiki documentation index](https://raw.githubusercontent.com/wiki/python-telegram-bot/python-telegram-bot/_Sidebar.md) | python-telegram-bot | unchanged |
-| [Telegram Applications](https://telegram.org/apps) | telegram-api | unchanged |
+| [Telegram Applications](https://telegram.org/apps) | telegram-api | changed |
 | [Telegram Blog](https://telegram.org/blog) | product-releases | unchanged |
 | [The Evolution of Telegram](https://telegram.org/evolution) | product-releases | unchanged |
 | [Telegram FAQ](https://telegram.org/faq) | telegram-api | unchanged |
