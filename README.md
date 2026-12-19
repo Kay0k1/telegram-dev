@@ -1,8 +1,8 @@
 # Telegram Dev — состояние официальных источников / source status
 
-Проверено / Checked: `2026-12-18T12:59:38.770088+00:00`
+Проверено / Checked: `2026-12-19T12:30:07.753342+00:00`
 
-Источников / Sources: **61** · Новых / New: **0** · Изменившихся / Changed: **2** · Без изменений / Unchanged: **59** · Ошибок / Failures: **0**
+Источников / Sources: **61** · Новых / New: **0** · Изменившихся / Changed: **1** · Без изменений / Unchanged: **60** · Ошибок / Failures: **0**
 
 Проверяется извлечённый текст официальных страниц. Хэш показывает изменение текста, но не описывает его смысл. Ошибка загрузки не считается обновлением или удалением документа.
 
@@ -55,7 +55,7 @@ Hashes compare extracted official source text; this report does not infer what a
 | [Telegram Widgets](https://core.telegram.org/widgets) | web-integrations | unchanged |
 | [aiogram 3.34.0 documentation](https://docs.aiogram.dev/en/latest/) | aiogram | unchanged |
 | [python-telegram-bot v22.8](https://docs.python-telegram-bot.org/en/stable/) | python-telegram-bot | unchanged |
-| [Docs](https://docs.ton.org/llms.txt) | ton | changed |
+| [Docs](https://docs.ton.org/llms.txt) | ton | unchanged |
 | [Changelog](https://docs.ton.org/tolk/changelog) | ton-releases | unchanged |
 | [grammY documentation index](https://grammy.dev/sitemap.xml) | grammy | unchanged |
 | [Instant View](https://instantview.telegram.org/) | web-integrations | unchanged |
